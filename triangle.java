@@ -1,3 +1,4 @@
+//RadhaKrishna 
 import java.util.*;
 
 void triangle(int n){
